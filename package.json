@@ -1,0 +1,16 @@
+{
+  "name": "student-api",
+  "version": "1.0.0",
+  "description": "SSE3308 Cloudflare Workers + D1 Student CRUD API",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 execute sse3308-students --local --file=./schema.sql",
+    "db:remote": "wrangler d1 execute sse3308-students --remote --file=./schema.sql",
+    "db:view": "wrangler d1 execute sse3308-students --remote --command=\"SELECT * FROM students;\""
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  },
+  "private": true
+}

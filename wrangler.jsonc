@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "student-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sse3308-students",
+      // Replace with the ID printed by: npx wrangler d1 create sse3308-students
+      "database_id": "YOUR_DATABASE_ID"
+    }
+  ]
+}
